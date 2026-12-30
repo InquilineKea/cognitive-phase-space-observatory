@@ -22,8 +22,8 @@
     "The physical cell under any account of cognition."
   ],
   [
-    "https://inquilinekea.github.io/genes-encoding-brain-proteins/",
-    "Genes Encoding Brain Proteins",
+    "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/",
+    "Genetics of Intelligence and Neuronal Complexity",
     "What is actually measured about human cognitive variation."
   ]
 ];
